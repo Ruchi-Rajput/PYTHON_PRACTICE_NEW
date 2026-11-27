@@ -471,3 +471,23 @@ print(count)
 print("Average salary is ",avg)
 print("Maximum salary is",maxx)
 print("Minimum salary is ",minn)
+
+
+
+
+# Taking a expression as input(as strint)
+input_math_expression = (input("Enterr a mathematical expression: "))
+
+# Evaluating the expression using eval()function
+result = eval(input_math_expression)
+print(result)
+
+# The absolute value of the result of the expression
+absolute_value = abs(result)
+
+# Find the length of the expression
+length_of_expression = len(input_math_expression)
+
+# Print a tuple containin absolute value of the result and length of the expression
+print("The Absoute value is",absolute_value)
+print("The length of the expression is",length_of_expression)
