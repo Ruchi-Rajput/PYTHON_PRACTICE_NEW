@@ -470,4 +470,4 @@ print(summ)
 print(count)
 print("Average salary is ",avg)
 print("Maximum salary is",maxx)
-print("Minimum salary is ",minn)hj 
+print("Minimum salary is ",minn)
