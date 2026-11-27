@@ -449,3 +449,25 @@ elif(num==99):
 else:
     print("Number is positive")
 print("I am happy now")
+
+
+salaries = []
+summ = 0
+count = 0
+
+for i in range(5):
+    salary = int(input(f"Enter the salary {i+1}:" ))
+    salaries.append(salary)
+    summ = summ+salary
+    count = i+1
+    i = i+1
+    avg = summ/count
+    maxx = max(salaries)
+    minn = min(salaries)
+    
+print(salaries)
+print(summ)
+print(count)
+print("Average salary is ",avg)
+print("Maximum salary is",maxx)
+print("Minimum salary is ",minn)hj 
