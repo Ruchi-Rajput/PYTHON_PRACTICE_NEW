@@ -503,3 +503,16 @@ elif Order =="pasta":
     print("You ordered Pasta🍝. Delicious choice!")
 else:
     print("Sorry😔. This item is not available!")
+
+
+    age = int(input("Enterr your age: "))
+ticket_price = 100  # Base ticket price
+
+if age <= 5:
+    print("🎉Free ticket! Children under 5 travel for free.")
+elif age < 12:
+    print(f"👦You have got discount ticket! You pay ₹{ticket_price * 0.50}.")
+elif age < 60:
+    print(f"🎫 Full Fare! You pay ₹{ticket_price}")
+else:
+    print(f"👴 Seniour Citizen Discount! You pay ₹{ticket_price * 0.30 }")
