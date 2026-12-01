@@ -534,3 +534,18 @@ if age >= 18:  #Outer if condition
 
 else:
     print("❌ You are not egilible for a driving license yet.Try again when you turn 18.")
+
+
+
+marks = float(input("Enter Your marks percentage: "))
+ 
+if marks >= 85: # Outer if condition
+    print("✅ You are egilible for a scholarship.")
+
+   
+    if marks >= 90:
+        print("🎉 Congratulations! You get a Full scholarship.")
+    else:
+        print("👍 You get a PARTIAL scholarship.")
+else:
+    print("❌ Sorry, You are not egilible for a sholarship. Keep working hard!")
