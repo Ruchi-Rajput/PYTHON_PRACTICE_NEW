@@ -516,3 +516,21 @@ elif age < 60:
     print(f"🎫 Full Fare! You pay ₹{ticket_price}")
 else:
     print(f"👴 Seniour Citizen Discount! You pay ₹{ticket_price * 0.30 }")
+
+
+
+
+age = int(input("Enter your age: "))
+
+if age >= 18:  #Outer if condition
+    print("✅ You are egilible  for a driving license.")
+
+    has_ID = input("Do you have a valid ID proof? (yes/no): ").lower()
+
+    if has_ID == "yes": #inner if condition
+        print("🎉 You can apply for the driving license!")
+    else:
+        print("⚠️ Sorry, you need valid ID proof to apply.")
+
+else:
+    print("❌ You are not egilible for a driving license yet.Try again when you turn 18.")
