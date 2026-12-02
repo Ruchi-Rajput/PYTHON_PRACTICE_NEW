@@ -552,6 +552,23 @@ else:
 
 
 # Checking Gmail:0
+email = input("Enter your mail address: ")
+
+# Initialize a flag to track validation status
+valid_email = False
+
+# Start the loop
+while not valid_email:
+    # Check if email contain "@" and "."
+    if "@" in email and "." in email:
+        print("Email address validation passed.")
+        valid_email = True
+    else:
+        print("Invalid email address format. Please try again.")
+        email = input("Please enter your mail address again: ")
+
+
+
 user_input = ""
 
 while user_input.lower() != 'exit':
