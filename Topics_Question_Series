@@ -568,7 +568,6 @@ while not valid_email:
         email = input("Please enter your mail address again: ")
 
 
-
 user_input = ""
 
 while user_input.lower() != 'exit':
@@ -577,3 +576,21 @@ while user_input.lower() != 'exit':
         print("You entered:",user_input)
 
 print("program terminated.")
+
+
+fruits = ['apple','banana','mango']
+for fruit in fruits:
+    print(fruit)
+
+strr = "That's how you'll rebuild your Python logic during your revision journey!"
+for i in strr:
+    print(i)
+
+
+num = int(input("enter number: "))
+for i in range(1,11):
+    print(f"{num} x {i} =",num*i)
+
+
+
+
