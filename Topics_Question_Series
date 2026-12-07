@@ -628,3 +628,25 @@ print('total_bill',total_bill)
 
 
 
+item_num = int(input('enter number of items: '))
+total_price = 0
+
+for i in range(item_num):
+    price = float(input('enter price of item: '))
+    total_price = total_price + price
+    i = i+1 
+
+    if total_price >= 5000:
+      dis = total_price*0.1
+    #   print("subtotal",total_price-dis )
+    elif 3000 <= total_price < 5000:
+        dis = total_price*0.05
+        # print("subtotal",total_price-dis )
+    else:
+        dis = 0
+
+total_bill = total_price- dis
+
+print('total price',total_price)
+print('discount',dis)
+print('total_bill',total_bill)
